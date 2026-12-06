@@ -3,7 +3,7 @@ BUFFER = "https://api.buffer.com"
 HEAD = {"Authorization": "Bearer " + os.environ["BUFFER_API_KEY"], "Content-Type": "application/json"}
 ORG = "6850395ed00e6701e40dbca1"
 CHANNELS = ["6a1c7e40c687a22dd4476a2c", "6abbf7afea19ca0bde25d1af"]
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
 DRY = os.environ.get("DRY_RUN") == "1"
 NL = chr(10)
 WEEKDAY = [(5,30),(7,30),(10,0),(12,30),(14,30),(15,45),(16,45),(17,45),(18,45),(19,45)]
